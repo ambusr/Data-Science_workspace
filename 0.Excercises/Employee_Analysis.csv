@@ -1,0 +1,11 @@
+emp_id,name,department,role,job_grade,experience_yrs,tenure_yrs,perf_rating,base_ctc_lpa,bonus_lpa,band_min_lpa,band_mid_lpa,band_max_lpa,total_ctc_lpa,compa_ratio,range_penetration
+EMP001,Vikramaditya Rao,Engineering,Senior Engineer,G4,6.5,3.5,4.5,18.5,2.5,15.0,18.5,22.0,21.0,1.0,0.5
+EMP002,Priya Deshmukh,Engineering,Software Engineer,G3,3.0,2.0,3.8,10.2,1.0,8.5,11.0,13.5,11.2,0.93,0.34
+EMP003,Nikhil Joshi,Engineering,Tech Lead,G5,9.0,4.5,4.8,28.0,4.5,22.0,27.5,33.0,32.5,1.02,0.55
+EMP004,Anjali Menon,Product,Product Manager,G4,5.5,2.5,4.2,21.0,3.0,16.0,20.5,25.0,24.0,1.02,0.56
+EMP005,Suresh Babu,Sales,Sales Executive,G2,2.0,1.5,3.2,6.4,0.8,5.5,7.0,8.5,7.2,0.91,0.3
+EMP006,Kavita Nair,Sales,Account Manager,G3,4.5,2.0,4.0,11.5,1.5,9.0,11.5,14.0,13.0,1.0,0.5
+EMP007,Deepak Chaturvedi,HR,HR Specialist,G2,2.5,1.5,3.6,6.8,0.5,5.5,7.0,8.5,7.3,0.97,0.43
+EMP008,Pooja Hegde,Finance,Financial Analyst,G3,4.0,2.5,4.1,10.8,1.2,8.5,11.0,13.5,12.0,0.98,0.46
+EMP009,Harish Kumar,Engineering,Software Engineer,G3,5.0,4.0,3.5,10.6,0.9,8.5,11.0,13.5,11.5,0.96,0.42
+EMP010,Shruti Sengupta,Product,Associate PM,G3,2.5,1.0,3.9,11.0,1.0,8.5,11.0,13.5,12.0,1.0,0.5

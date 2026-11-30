@@ -1,0 +1,501 @@
+Car_ID,Brand,Model,Body_Type,Year,Kms_Driven,Fuel_Type,Transmission,Owner,Seller_Type,City,Engine_L,Mileage_kmpl,Present_Price_INR,Selling_Price_INR
+CAR_1001,Kia,Seltos,SUV,2016,179903,Diesel,Automatic,First Owner,Individual,Mumbai,1.5,18.1,1814000,399000
+CAR_1002,Honda,City,Sedan,2023,16547,Petrol,Automatic,First Owner,Individual,Mumbai,1.5,17.8,1534000,1062000
+CAR_1003,Kia,Sonet,SUV,2025,8689,Petrol,Automatic,First Owner,Individual,Bengaluru,1.2,18.7,1166000,1032000
+CAR_1004,Tata,Harrier,SUV,2024,26623,CNG,Automatic,First Owner,Dealer,Mumbai,2.0,22.1,2232000,1828000
+CAR_1005,Tata,Tiago,Hatchback,2019,115536,Petrol,Automatic,Second Owner,Dealer,Bengaluru,1.2,19.5,702000,228000
+CAR_1006,Tata,Tiago,Hatchback,2022,85550,Petrol,Manual,First Owner,Individual,Jaipur,1.2,20.9,650000,367000
+CAR_1007,Kia,Seltos,SUV,2023,39625,Petrol,Manual,First Owner,Individual,Bengaluru,1.5,17.7,1500000,958000
+CAR_1008,Honda,Amaze,Sedan,2021,70298,Diesel,Manual,Second Owner,Individual,Delhi,1.2,19.2,952000,418000
+CAR_1009,Tata,Tiago,Hatchback,2020,68157,Petrol,Automatic,First Owner,Dealer,Kochi,1.2,19.5,702000,293000
+CAR_1010,Honda,Amaze,Sedan,2021,64580,Petrol,Manual,First Owner,Dealer,Delhi,1.2,20.5,850000,432000
+CAR_1011,Mahindra,Scorpio-N,SUV,2024,27075,Diesel,Automatic,First Owner,Dealer,Hyderabad,2.2,16.7,2117000,1562000
+CAR_1012,Hyundai,Grand i10 Nios,Hatchback,2020,53342,Petrol,Automatic,First Owner,Dealer,Delhi,1.2,19.6,756000,333000
+CAR_1013,Hyundai,Creta,SUV,2017,72534,Petrol,Automatic,First Owner,Dealer,Kochi,1.5,16.1,1598000,592000
+CAR_1014,Mahindra,XUV300,SUV,2022,17769,Diesel,Manual,First Owner,Individual,Hyderabad,1.2,21.9,1176000,656000
+CAR_1015,BMW,3 Series,Luxury Sedan,2021,56122,Diesel,Automatic,First Owner,Dealer,Delhi,2.0,14.8,6290000,2782000
+CAR_1016,Skoda,Slavia,Sedan,2015,37262,CNG,Manual,First Owner,Dealer,Pune,1.5,25.0,1505000,351000
+CAR_1017,Maruti Suzuki,Dzire,Sedan,2021,103234,CNG,Manual,First Owner,Dealer,Pune,1.2,30.5,848000,451000
+CAR_1018,Maruti Suzuki,Swift,Hatchback,2023,48353,Petrol,Manual,First Owner,Dealer,Jaipur,1.2,23.5,750000,480000
+CAR_1019,MG,Hector,SUV,2012,101688,Petrol,Manual,Second Owner,Dealer,Chennai,1.5,13.4,1750000,238000
+CAR_1020,Mahindra,Thar,SUV,2017,96017,Petrol,Manual,Second Owner,Dealer,Delhi,2.0,16.3,1450000,393000
+CAR_1021,Mahindra,XUV300,SUV,2021,56275,Petrol,Manual,First Owner,Trustmark Dealer,Mumbai,1.2,14.9,1050000,464000
+CAR_1022,Mahindra,XUV700,SUV,2016,99880,Diesel,Automatic,First Owner,Dealer,Bengaluru,2.0,14.2,2419000,626000
+CAR_1023,MG,Hector,SUV,2015,147791,Diesel,Automatic,First Owner,Dealer,Chennai,1.5,14.3,2117000,399000
+CAR_1024,Mahindra,Scorpio-N,SUV,2021,56719,Petrol,Automatic,First Owner,Dealer,Bengaluru,2.2,15.3,1890000,914000
+CAR_1025,Mahindra,Thar,SUV,2021,48064,Diesel,Manual,First Owner,Dealer,Mumbai,2.0,16.6,1624000,828000
+CAR_1026,Volkswagen,Polo,Hatchback,2020,70693,Diesel,Manual,First Owner,Dealer,Jaipur,1.0,18.3,952000,369000
+CAR_1027,Honda,Amaze,Sedan,2019,73448,Diesel,Automatic,Second Owner,Dealer,Pune,1.2,19.2,1028000,385000
+CAR_1028,Maruti Suzuki,Swift,Hatchback,2017,146261,Petrol,Automatic,First Owner,Dealer,Bengaluru,1.2,22.2,810000,238000
+CAR_1029,Hyundai,i20,Hatchback,2024,33154,CNG,Manual,Second Owner,Trustmark Dealer,Ahmedabad,1.2,26.8,954000,721000
+CAR_1030,Skoda,Slavia,Sedan,2024,17769,Petrol,Manual,First Owner,Trustmark Dealer,Kochi,1.5,19.9,1420000,1076000
+CAR_1031,Kia,Seltos,SUV,2014,143772,Petrol,Automatic,First Owner,Individual,Chennai,1.5,16.4,1620000,301000
+CAR_1032,Kia,Seltos,SUV,2013,181356,Petrol,Manual,Second Owner,Dealer,Delhi,1.5,17.1,1500000,223000
+CAR_1033,Skoda,Slavia,Sedan,2018,120726,CNG,Manual,Third Owner,Dealer,Ahmedabad,1.5,24.2,1505000,388000
+CAR_1034,Mahindra,Thar,SUV,2018,118551,Diesel,Manual,Second Owner,Dealer,Mumbai,2.0,17.2,1624000,506000
+CAR_1035,Hyundai,Creta,SUV,2018,110616,Diesel,Manual,First Owner,Dealer,Bengaluru,1.5,20.8,1658000,568000
+CAR_1036,Honda,Amaze,Sedan,2020,63540,Diesel,Manual,First Owner,Individual,Mumbai,1.2,21.2,952000,398000
+CAR_1037,Kia,Seltos,SUV,2014,75565,CNG,Manual,First Owner,Individual,Hyderabad,1.5,21.8,1590000,321000
+CAR_1038,Toyota,Fortuner,SUV,2017,98152,Diesel,Automatic,Third Owner,Individual,Pune,2.8,11.1,4596000,1246000
+CAR_1039,Maruti Suzuki,Swift,Hatchback,2021,43848,Diesel,Manual,First Owner,Individual,Jaipur,1.2,23.3,840000,453000
+CAR_1040,Tata,Harrier,SUV,2016,167687,Petrol,Automatic,First Owner,Dealer,Delhi,2.0,15.2,2106000,465000
+CAR_1041,Toyota,Innova Crysta,MUV,2019,45248,Diesel,Automatic,First Owner,Dealer,Chennai,2.4,13.5,2722000,1157000
+CAR_1042,Kia,Seltos,SUV,2015,152192,Petrol,Manual,First Owner,Dealer,Kolkata,1.5,16.9,1500000,319000
+CAR_1043,Tata,Harrier,SUV,2025,17616,Petrol,Manual,First Owner,Dealer,Delhi,2.0,14.2,1950000,1706000
+CAR_1044,Maruti Suzuki,Grand Vitara,SUV,2022,53326,Petrol,Manual,First Owner,Dealer,Delhi,1.5,21.5,1450000,906000
+CAR_1045,Maruti Suzuki,Alto K10,Hatchback,2024,10988,Petrol,Manual,First Owner,Dealer,Kolkata,1.0,25.3,450000,348000
+CAR_1046,Hyundai,Creta,SUV,2023,64130,CNG,Manual,First Owner,Trustmark Dealer,Chennai,1.5,23.2,1569000,1113000
+CAR_1047,BMW,3 Series,Luxury Sedan,2018,35902,Diesel,Manual,Third Owner,Dealer,Chennai,2.0,14.6,5824000,1127000
+CAR_1048,Tata,Nexon,SUV,2024,30495,Petrol,Automatic,First Owner,Dealer,Chennai,1.2,17.4,1210000,902000
+CAR_1049,Hyundai,Venue,SUV,2014,102261,Petrol,Automatic,Second Owner,Individual,Delhi,1.2,18.9,1134000,231000
+CAR_1050,Mahindra,XUV300,SUV,2023,22964,Diesel,Manual,First Owner,Dealer,Bengaluru,1.2,19.2,1176000,793000
+CAR_1051,Toyota,Fortuner,SUV,2013,163492,Petrol,Manual,Second Owner,Dealer,Delhi,2.8,9.7,3800000,640000
+CAR_1052,Mahindra,Thar,SUV,2017,115787,Petrol,Automatic,Second Owner,Dealer,Ahmedabad,2.0,17.3,1566000,398000
+CAR_1053,Mercedes-Benz,C-Class,Luxury Sedan,2019,86813,Diesel,Automatic,First Owner,Dealer,Bengaluru,2.0,14.6,7016000,2114000
+CAR_1054,Tata,Harrier,SUV,2014,158693,Petrol,Automatic,Second Owner,Individual,Chennai,2.0,18.1,2106000,326000
+CAR_1055,Maruti Suzuki,Grand Vitara,SUV,2021,44832,Petrol,Automatic,Second Owner,Dealer,Hyderabad,1.5,20.3,1566000,746000
+CAR_1056,Honda,City,Sedan,2015,158224,Petrol,Automatic,Second Owner,Individual,Delhi,1.5,17.7,1534000,283000
+CAR_1057,Maruti Suzuki,Brezza,SUV,2016,20365,Petrol,Automatic,First Owner,Individual,Mumbai,1.5,20.1,1134000,332000
+CAR_1058,Hyundai,Verna,Sedan,2020,57914,Petrol,Automatic,Second Owner,Individual,Chennai,1.5,17.6,1458000,653000
+CAR_1059,Honda,City,Sedan,2021,87178,Diesel,Manual,Second Owner,Dealer,Kolkata,1.5,20.2,1590000,684000
+CAR_1060,Hyundai,Venue,SUV,2023,32598,Petrol,Manual,First Owner,Individual,Bengaluru,1.2,18.1,1050000,796000
+CAR_1061,Maruti Suzuki,Ertiga,MUV,2019,63986,Petrol,Manual,Second Owner,Dealer,Hyderabad,1.5,21.2,1080000,413000
+CAR_1062,Maruti Suzuki,Grand Vitara,SUV,2024,23361,Diesel,Manual,First Owner,Individual,Mumbai,1.5,22.6,1624000,1406000
+CAR_1063,MG,Hector,SUV,2022,48255,Diesel,Automatic,First Owner,Dealer,Bengaluru,1.5,16.1,2117000,1191000
+CAR_1064,Honda,City,Sedan,2021,116235,Petrol,Automatic,Second Owner,Individual,Ahmedabad,1.5,17.2,1534000,714000
+CAR_1065,Hyundai,i20,Hatchback,2018,73714,Petrol,Manual,Second Owner,Individual,Mumbai,1.2,18.3,900000,297000
+CAR_1066,Maruti Suzuki,Baleno,Hatchback,2023,38423,Petrol,Manual,First Owner,Individual,Bengaluru,1.2,23.7,820000,546000
+CAR_1067,Tata,Altroz,Hatchback,2019,61160,Petrol,Automatic,First Owner,Trustmark Dealer,Bengaluru,1.2,20.6,864000,296000
+CAR_1068,Tata,Harrier,SUV,2020,73094,Diesel,Manual,First Owner,Dealer,Delhi,2.0,18.3,2184000,852000
+CAR_1069,Kia,Seltos,SUV,2021,38139,Diesel,Automatic,First Owner,Dealer,Pune,1.5,19.2,1814000,909000
+CAR_1070,Mahindra,XUV300,SUV,2018,124777,Diesel,Manual,Second Owner,Dealer,Hyderabad,1.2,17.8,1176000,343000
+CAR_1071,Volkswagen,Polo,Hatchback,2020,56611,Petrol,Manual,First Owner,Dealer,Mumbai,1.0,20.0,850000,350000
+CAR_1072,Kia,Sonet,SUV,2023,11797,Diesel,Automatic,First Owner,Dealer,Hyderabad,1.2,22.4,1306000,806000
+CAR_1073,MG,Hector,SUV,2020,69360,Diesel,Manual,First Owner,Individual,Pune,1.5,18.0,1960000,793000
+CAR_1074,Mahindra,XUV700,SUV,2013,227179,Diesel,Manual,First Owner,Dealer,Chennai,2.0,15.0,2240000,340000
+CAR_1075,Hyundai,Creta,SUV,2023,45867,Petrol,Manual,First Owner,Trustmark Dealer,Hyderabad,1.5,16.6,1480000,1018000
+CAR_1076,Skoda,Slavia,Sedan,2019,35486,Petrol,Manual,Second Owner,Trustmark Dealer,Hyderabad,1.5,18.4,1420000,483000
+CAR_1077,BMW,3 Series,Luxury Sedan,2017,126029,Diesel,Automatic,First Owner,Dealer,Mumbai,2.0,14.0,6290000,1341000
+CAR_1078,Volkswagen,Virtus,Sedan,2023,44360,Petrol,Automatic,First Owner,Dealer,Mumbai,1.5,20.1,1512000,1016000
+CAR_1079,Maruti Suzuki,Alto K10,Hatchback,2014,85626,Petrol,Manual,First Owner,Individual,Hyderabad,1.0,23.7,450000,99000
+CAR_1080,Honda,City,Sedan,2024,25166,Diesel,Automatic,First Owner,Individual,Mumbai,1.5,21.6,1718000,1282000
+CAR_1081,Hyundai,Grand i10 Nios,Hatchback,2018,141763,Petrol,Manual,Fourth & Above,Individual,Pune,1.2,21.6,700000,171000
+CAR_1082,Hyundai,Creta,SUV,2020,86161,Diesel,Manual,First Owner,Dealer,Delhi,1.5,19.6,1658000,785000
+CAR_1083,Toyota,Innova Crysta,MUV,2014,109299,Petrol,Manual,Second Owner,Dealer,Pune,2.4,12.1,2250000,522000
+CAR_1084,Maruti Suzuki,Ertiga,MUV,2025,15909,CNG,Manual,First Owner,Individual,Delhi,1.5,28.4,1145000,980000
+CAR_1085,BMW,3 Series,Luxury Sedan,2023,21893,Diesel,Automatic,First Owner,Individual,Hyderabad,2.0,13.5,6290000,4059000
+CAR_1086,Maruti Suzuki,Wagon R,Hatchback,2013,149052,CNG,Manual,Second Owner,Individual,Ahmedabad,1.2,30.9,657000,124000
+CAR_1087,Hyundai,i20,Hatchback,2015,123679,Petrol,Automatic,Third Owner,Individual,Chennai,1.2,22.4,972000,196000
+CAR_1088,Maruti Suzuki,Alto K10,Hatchback,2024,19633,Petrol,Automatic,Second Owner,Individual,Chennai,1.0,24.1,486000,318000
+CAR_1089,Hyundai,Verna,Sedan,2025,12282,CNG,Manual,First Owner,Dealer,Bengaluru,1.5,24.9,1431000,1229000
+CAR_1090,Maruti Suzuki,Swift,Hatchback,2023,43657,CNG,Manual,First Owner,Dealer,Hyderabad,1.2,27.5,795000,607000
+CAR_1091,Tata,Nexon,SUV,2016,98110,Diesel,Manual,First Owner,Individual,Delhi,1.2,17.4,1254000,331000
+CAR_1092,Kia,Sonet,SUV,2020,59956,Petrol,Manual,First Owner,Individual,Mumbai,1.2,19.0,1080000,442000
+CAR_1093,Tata,Harrier,SUV,2014,129995,Petrol,Manual,Second Owner,Individual,Bengaluru,2.0,15.7,1950000,306000
+CAR_1094,BMW,3 Series,Luxury Sedan,2020,102168,Petrol,Manual,First Owner,Dealer,Delhi,2.0,14.8,5200000,1758000
+CAR_1095,Toyota,Fortuner,SUV,2022,36173,Diesel,Automatic,Second Owner,Dealer,Mumbai,2.8,12.6,4596000,2498000
+CAR_1096,Skoda,Slavia,Sedan,2014,142530,Petrol,Automatic,First Owner,Dealer,Ahmedabad,1.5,16.8,1534000,264000
+CAR_1097,Kia,Sonet,SUV,2021,59081,CNG,Automatic,First Owner,Dealer,Chennai,1.2,24.4,1236000,609000
+CAR_1098,Tata,Harrier,SUV,2023,36806,CNG,Automatic,First Owner,Dealer,Delhi,2.0,23.2,2232000,1447000
+CAR_1099,Kia,Seltos,SUV,2024,35331,Petrol,Manual,First Owner,Dealer,Mumbai,1.5,17.1,1500000,1088000
+CAR_1100,Maruti Suzuki,Swift,Hatchback,2024,16169,Petrol,Manual,First Owner,Trustmark Dealer,Bengaluru,1.2,23.3,750000,635000
+CAR_1101,Tata,Altroz,Hatchback,2022,68235,Petrol,Manual,First Owner,Dealer,Mumbai,1.2,19.8,800000,407000
+CAR_1102,Maruti Suzuki,Ertiga,MUV,2022,70854,Diesel,Automatic,First Owner,Dealer,Mumbai,1.5,23.8,1306000,792000
+CAR_1103,Mahindra,Scorpio-N,SUV,2019,84353,Diesel,Automatic,First Owner,Dealer,Mumbai,2.2,16.6,2117000,750000
+CAR_1104,Tata,Harrier,SUV,2022,57679,Petrol,Manual,Second Owner,Dealer,Mumbai,2.0,17.8,1950000,1015000
+CAR_1105,Skoda,Slavia,Sedan,2012,109937,Petrol,Manual,First Owner,Individual,Bengaluru,1.5,17.3,1420000,201000
+CAR_1106,Maruti Suzuki,Wagon R,Hatchback,2025,15193,Petrol,Automatic,First Owner,Individual,Chennai,1.2,24.6,670000,593000
+CAR_1107,Hyundai,Grand i10 Nios,Hatchback,2014,151629,Petrol,Manual,Third Owner,Dealer,Kochi,1.2,21.5,700000,131000
+CAR_1108,Maruti Suzuki,Baleno,Hatchback,2021,65506,CNG,Automatic,First Owner,Individual,Hyderabad,1.2,28.1,939000,485000
+CAR_1109,Mahindra,XUV300,SUV,2025,24317,Diesel,Manual,First Owner,Dealer,Jaipur,1.2,20.1,1176000,1004000
+CAR_1110,Maruti Suzuki,Swift,Hatchback,2014,77014,Petrol,Automatic,Fourth & Above,Dealer,Ahmedabad,1.2,22.0,810000,138000
+CAR_1111,Maruti Suzuki,Baleno,Hatchback,2022,48816,CNG,Manual,First Owner,Individual,Chennai,1.2,32.5,869000,526000
+CAR_1112,Maruti Suzuki,Grand Vitara,SUV,2021,39878,CNG,Automatic,First Owner,Individual,Bengaluru,1.5,26.5,1660000,892000
+CAR_1113,Volkswagen,Polo,Hatchback,2016,155261,Petrol,Manual,Second Owner,Dealer,Chennai,1.0,18.2,850000,188000
+CAR_1114,Maruti Suzuki,Grand Vitara,SUV,2021,60916,Petrol,Automatic,First Owner,Dealer,Delhi,1.5,22.4,1566000,896000
+CAR_1115,Hyundai,i20,Hatchback,2014,140892,Petrol,Manual,Second Owner,Individual,Delhi,1.2,17.8,900000,176000
+CAR_1116,Mahindra,Scorpio-N,SUV,2019,25391,Diesel,Manual,Second Owner,Individual,Hyderabad,2.2,18.1,1960000,748000
+CAR_1117,Mahindra,Scorpio-N,SUV,2017,104481,Diesel,Automatic,Third Owner,Dealer,Hyderabad,2.2,18.4,2117000,454000
+CAR_1118,Tata,Tiago,Hatchback,2022,35293,Petrol,Automatic,First Owner,Dealer,Hyderabad,1.2,22.4,702000,410000
+CAR_1119,Honda,Amaze,Sedan,2013,175695,Petrol,Manual,Third Owner,Dealer,Pune,1.2,17.5,850000,116000
+CAR_1120,Toyota,Innova Crysta,MUV,2019,65825,Diesel,Manual,Second Owner,Trustmark Dealer,Chennai,2.4,15.3,2520000,974000
+CAR_1121,Volkswagen,Virtus,Sedan,2021,62370,Petrol,Manual,Second Owner,Individual,Hyderabad,1.5,17.2,1400000,631000
+CAR_1122,Hyundai,Venue,SUV,2023,25217,Petrol,Manual,First Owner,Individual,Mumbai,1.2,19.9,1050000,748000
+CAR_1123,Maruti Suzuki,Dzire,Sedan,2012,75499,Petrol,Manual,First Owner,Dealer,Delhi,1.2,20.9,800000,131000
+CAR_1124,Toyota,Innova Crysta,MUV,2021,72822,Diesel,Automatic,Second Owner,Trustmark Dealer,Kolkata,2.4,16.0,2722000,1306000
+CAR_1125,Toyota,Glanza,Hatchback,2019,143673,Petrol,Manual,Second Owner,Trustmark Dealer,Mumbai,1.2,23.5,830000,304000
+CAR_1126,Honda,Amaze,Sedan,2019,111015,Diesel,Automatic,First Owner,Individual,Hyderabad,1.2,19.7,1028000,366000
+CAR_1127,Toyota,Fortuner,SUV,2024,25725,Diesel,Automatic,First Owner,Dealer,Mumbai,2.8,12.0,4596000,3554000
+CAR_1128,Hyundai,i20,Hatchback,2023,26828,Petrol,Automatic,First Owner,Individual,Bengaluru,1.2,21.4,972000,697000
+CAR_1129,Hyundai,Verna,Sedan,2021,57507,CNG,Automatic,Second Owner,Trustmark Dealer,Bengaluru,1.5,24.8,1545000,815000
+CAR_1130,Toyota,Innova Crysta,MUV,2017,120845,Diesel,Automatic,First Owner,Dealer,Mumbai,2.4,15.3,2722000,891000
+CAR_1131,Mercedes-Benz,C-Class,Luxury Sedan,2023,32512,Diesel,Automatic,First Owner,Dealer,Chennai,2.0,13.9,7016000,4062000
+CAR_1132,Toyota,Glanza,Hatchback,2025,22118,Petrol,Manual,Second Owner,Dealer,Mumbai,1.2,21.3,830000,697000
+CAR_1133,Toyota,Innova Crysta,MUV,2018,108149,Petrol,Automatic,Second Owner,Dealer,Chennai,2.4,14.65,2430000,858000
+CAR_1134,Hyundai,Verna,Sedan,2020,85383,Petrol,Manual,First Owner,Dealer,Bengaluru,1.5,17.9,1350000,651000
+CAR_1135,Maruti Suzuki,Grand Vitara,SUV,2014,118141,Petrol,Manual,First Owner,Dealer,Bengaluru,1.5,18.8,1450000,336000
+CAR_1136,Tata,Punch,SUV,2012,176030,Petrol,Manual,Second Owner,Dealer,Delhi,1.2,20.1,780000,98000
+CAR_1137,Maruti Suzuki,Ertiga,MUV,2022,50223,Petrol,Manual,First Owner,Trustmark Dealer,Hyderabad,1.5,21.1,1080000,607000
+CAR_1138,Hyundai,Venue,SUV,2023,18960,Petrol,Manual,First Owner,Dealer,Hyderabad,1.2,19.0,1050000,773000
+CAR_1139,Mercedes-Benz,C-Class,Luxury Sedan,2021,62363,Diesel,Automatic,First Owner,Dealer,Delhi,2.0,14.7,7016000,3103000
+CAR_1140,Tata,Tiago,Hatchback,2025,12066,Petrol,Manual,First Owner,Individual,Delhi,1.2,19.7,650000,586000
+CAR_1141,Maruti Suzuki,Swift,Hatchback,2024,17554,CNG,Manual,First Owner,Individual,Mumbai,1.2,28.0,795000,622000
+CAR_1142,Kia,Sonet,SUV,2018,90666,Petrol,Manual,Second Owner,Dealer,Mumbai,1.2,17.3,1080000,293000
+CAR_1143,Mahindra,XUV300,SUV,2016,108532,Diesel,Manual,First Owner,Dealer,Kolkata,1.2,21.5,1176000,258000
+CAR_1144,Maruti Suzuki,Dzire,Sedan,2022,38371,Petrol,Manual,First Owner,Dealer,Bengaluru,1.2,22.6,800000,509000
+CAR_1145,Mercedes-Benz,C-Class,Luxury Sedan,2018,113106,Diesel,Manual,Second Owner,Dealer,Delhi,2.0,16.1,6496000,1452000
+CAR_1146,Hyundai,i20,Hatchback,2022,54489,Petrol,Manual,First Owner,Dealer,Bengaluru,1.2,18.5,900000,554000
+CAR_1147,Hyundai,Venue,SUV,2019,63476,Diesel,Automatic,First Owner,Dealer,Bengaluru,1.2,21.0,1270000,510000
+CAR_1148,Mahindra,XUV700,SUV,2024,19511,Diesel,Manual,First Owner,Individual,Ahmedabad,2.0,17.3,2240000,1674000
+CAR_1149,BMW,3 Series,Luxury Sedan,2019,74054,Diesel,Automatic,First Owner,Dealer,Pune,2.0,16.4,6290000,1922000
+CAR_1150,Maruti Suzuki,Alto K10,Hatchback,2014,198552,Petrol,Manual,Second Owner,Dealer,Delhi,1.0,23.4,450000,85000
+CAR_1151,Maruti Suzuki,Brezza,SUV,2020,58675,Diesel,Automatic,Second Owner,Dealer,Jaipur,1.5,22.1,1270000,548000
+CAR_1152,Tata,Altroz,Hatchback,2017,118104,Petrol,Manual,Fourth & Above,Individual,Delhi,1.2,20.9,800000,157000
+CAR_1153,Maruti Suzuki,Wagon R,Hatchback,2021,66060,Petrol,Manual,Second Owner,Dealer,Bengaluru,1.2,24.4,620000,286000
+CAR_1154,Tata,Tiago,Hatchback,2019,67015,Petrol,Manual,Second Owner,Individual,Ahmedabad,1.2,19.7,650000,230000
+CAR_1155,Tata,Harrier,SUV,2021,67221,Petrol,Automatic,First Owner,Dealer,Pune,2.0,14.7,2106000,981000
+CAR_1156,Maruti Suzuki,Wagon R,Hatchback,2015,151547,CNG,Manual,Second Owner,Individual,Hyderabad,1.2,29.4,657000,151000
+CAR_1157,Mahindra,XUV300,SUV,2016,123207,Diesel,Manual,Third Owner,Individual,Kochi,1.2,20.7,1176000,215000
+CAR_1158,Maruti Suzuki,Baleno,Hatchback,2015,152759,Petrol,Manual,First Owner,Dealer,Kolkata,1.2,21.6,820000,214000
+CAR_1159,Mahindra,Thar,SUV,2023,46048,Petrol,Manual,First Owner,Dealer,Mumbai,2.0,16.2,1450000,958000
+CAR_1160,Maruti Suzuki,Baleno,Hatchback,2022,58772,CNG,Manual,Second Owner,Dealer,Chennai,1.2,23.549999999999997,869000,503000
+CAR_1161,Maruti Suzuki,Baleno,Hatchback,2020,62246,CNG,Manual,First Owner,Individual,Mumbai,1.2,28.5,869000,397000
+CAR_1162,Mahindra,XUV300,SUV,2020,64221,Diesel,Manual,First Owner,Dealer,Mumbai,1.2,19.3,1176000,518000
+CAR_1163,MG,Hector,SUV,2014,165443,Petrol,Manual,Second Owner,Individual,Kolkata,1.5,15.8,1750000,286000
+CAR_1164,Toyota,Fortuner,SUV,2022,59778,Petrol,Manual,Third Owner,Dealer,Pune,2.8,11.5,3800000,1733000
+CAR_1165,Volkswagen,Polo,Hatchback,2023,33957,Petrol,Manual,First Owner,Individual,Delhi,1.0,15.9,850000,510000
+CAR_1166,Mahindra,XUV700,SUV,2019,128421,Diesel,Automatic,First Owner,Individual,Mumbai,2.0,17.0,2419000,886000
+CAR_1167,Volkswagen,Virtus,Sedan,2024,15992,Petrol,Manual,First Owner,Individual,Delhi,1.5,17.0,1400000,1071000
+CAR_1168,Hyundai,Grand i10 Nios,Hatchback,2020,48932,Petrol,Manual,First Owner,Individual,Jaipur,1.2,20.8,700000,330000
+CAR_1169,Tata,Altroz,Hatchback,2023,42373,Petrol,Manual,First Owner,Individual,Delhi,1.2,19.9,800000,518000
+CAR_1170,Mahindra,XUV300,SUV,2018,89275,Petrol,Manual,First Owner,Dealer,Hyderabad,1.2,16.0,1050000,336000
+CAR_1171,Mahindra,Thar,SUV,2020,61881,Diesel,Manual,First Owner,Dealer,Ahmedabad,2.0,18.4,1624000,662000
+CAR_1172,Mahindra,Thar,SUV,2018,69112,Petrol,Manual,Second Owner,Individual,Hyderabad,2.0,14.8,1450000,460000
+CAR_1173,Maruti Suzuki,Baleno,Hatchback,2022,40664,Petrol,Manual,First Owner,Trustmark Dealer,Kolkata,1.2,22.7,820000,510000
+CAR_1174,Maruti Suzuki,Wagon R,Hatchback,2014,176507,Petrol,Manual,Third Owner,Dealer,Kolkata,1.2,23.6,620000,104000
+CAR_1175,Hyundai,Venue,SUV,2017,88394,Petrol,Manual,Second Owner,Trustmark Dealer,Hyderabad,1.2,19.6,1050000,319000
+CAR_1176,Mahindra,Scorpio-N,SUV,2020,96389,Diesel,Manual,First Owner,Dealer,Bengaluru,2.2,15.6,1960000,760000
+CAR_1177,Skoda,Slavia,Sedan,2021,39775,Petrol,Automatic,First Owner,Trustmark Dealer,Bengaluru,1.5,20.5,1534000,771000
+CAR_1178,Mahindra,XUV700,SUV,2022,48579,Diesel,Automatic,First Owner,Trustmark Dealer,Bengaluru,2.0,16.0,2419000,1401000
+CAR_1179,Hyundai,Grand i10 Nios,Hatchback,2023,45641,Petrol,Manual,First Owner,Dealer,Ahmedabad,1.2,19.5,700000,507000
+CAR_1180,Kia,Sonet,SUV,2020,99541,Petrol,Manual,First Owner,Dealer,Chennai,1.2,17.7,1080000,460000
+CAR_1181,Tata,Nexon,SUV,2023,30028,Petrol,Automatic,First Owner,Dealer,Delhi,1.2,17.4,1210000,838000
+CAR_1182,Hyundai,Grand i10 Nios,Hatchback,2021,47911,Diesel,Automatic,Second Owner,Dealer,Pune,1.2,24.2,847000,410000
+CAR_1183,Hyundai,Creta,SUV,2017,112507,Diesel,Automatic,Second Owner,Dealer,Bengaluru,1.5,20.9,1790000,490000
+CAR_1184,Mercedes-Benz,C-Class,Luxury Sedan,2019,82039,Petrol,Automatic,Third Owner,Individual,Pune,2.0,12.5,6264000,1485000
+CAR_1185,Kia,Sonet,SUV,2012,217510,CNG,Manual,First Owner,Individual,Hyderabad,1.2,23.8,1145000,143000
+CAR_1186,Tata,Nexon,SUV,2017,88899,Petrol,Manual,Second Owner,Dealer,Kochi,1.2,15.1,1120000,269000
+CAR_1187,Maruti Suzuki,Ertiga,MUV,2023,55364,Petrol,Manual,First Owner,Individual,Chennai,1.5,21.2,1080000,666000
+CAR_1188,Mahindra,XUV700,SUV,2014,149337,Petrol,Automatic,Third Owner,Individual,Chennai,2.0,13.4,2160000,324000
+CAR_1189,Honda,Amaze,Sedan,2019,71188,Petrol,Manual,First Owner,Individual,Chennai,1.2,20.4,850000,330000
+CAR_1190,Kia,Seltos,SUV,2021,47666,Diesel,Manual,Third Owner,Dealer,Bengaluru,1.5,19.1,1680000,620000
+CAR_1191,Mahindra,Thar,SUV,2017,101232,Diesel,Automatic,First Owner,Individual,Delhi,2.0,17.0,1754000,435000
+CAR_1192,Hyundai,Verna,Sedan,2020,78030,CNG,Manual,First Owner,Dealer,Delhi,1.5,19.05,1431000,656000
+CAR_1193,Honda,City,Sedan,2014,104474,Diesel,Manual,Second Owner,Trustmark Dealer,Mumbai,1.5,20.5,1590000,282000
+CAR_1194,Maruti Suzuki,Alto K10,Hatchback,2019,93347,CNG,Manual,Second Owner,Trustmark Dealer,Pune,1.0,31.3,477000,187000
+CAR_1195,Toyota,Glanza,Hatchback,2021,69033,Petrol,Automatic,First Owner,Dealer,Bengaluru,1.2,24.2,896000,421000
+CAR_1196,Mahindra,Scorpio-N,SUV,2024,23964,Diesel,Automatic,First Owner,Individual,Hyderabad,2.2,18.9,2117000,1695000
+CAR_1197,Hyundai,Grand i10 Nios,Hatchback,2021,64118,CNG,Manual,First Owner,Dealer,Bengaluru,1.2,26.5,742000,378000
+CAR_1198,Mercedes-Benz,C-Class,Luxury Sedan,2019,74828,Diesel,Manual,Second Owner,Dealer,Bengaluru,2.0,16.5,6496000,1649000
+CAR_1199,Tata,Harrier,SUV,2019,80911,Petrol,Automatic,First Owner,Individual,Pune,2.0,17.6,2106000,722000
+CAR_1200,Honda,Amaze,Sedan,2018,40516,Petrol,Manual,First Owner,Dealer,Mumbai,1.2,20.2,850000,304000
+CAR_1201,Maruti Suzuki,Alto K10,Hatchback,2018,84671,Petrol,Manual,Second Owner,Dealer,Pune,1.0,24.5,450000,149000
+CAR_1202,Maruti Suzuki,Brezza,SUV,2020,106175,Diesel,Automatic,First Owner,Dealer,Kochi,1.5,24.1,1270000,580000
+CAR_1203,Toyota,Fortuner,SUV,2016,170485,Diesel,Automatic,Third Owner,Individual,Ahmedabad,2.8,12.7,4596000,1027000
+CAR_1204,Kia,Seltos,SUV,2018,44414,CNG,Automatic,Second Owner,Dealer,Kolkata,1.5,21.7,1717000,522000
+CAR_1205,Honda,Amaze,Sedan,2019,58981,Petrol,Automatic,Third Owner,Individual,Bengaluru,1.2,17.7,918000,269000
+CAR_1206,Kia,Sonet,SUV,2021,54788,CNG,Automatic,First Owner,Dealer,Kolkata,1.2,25.3,1236000,632000
+CAR_1207,Mahindra,XUV300,SUV,2017,86885,Diesel,Manual,Second Owner,Individual,Mumbai,1.2,19.5,1176000,306000
+CAR_1208,Hyundai,Venue,SUV,2020,105779,Petrol,Automatic,Second Owner,Dealer,Delhi,1.2,18.1,1134000,470000
+CAR_1209,Hyundai,Venue,SUV,2017,32558,Diesel,Manual,Fourth & Above,Dealer,Ahmedabad,1.2,21.3,1176000,292000
+CAR_1210,Maruti Suzuki,Baleno,Hatchback,2023,30585,Petrol,Manual,Second Owner,Dealer,Ahmedabad,1.2,21.1,820000,533000
+CAR_1211,Hyundai,i20,Hatchback,2015,110800,Petrol,Manual,First Owner,Dealer,Pune,1.2,21.7,900000,233000
+CAR_1212,Toyota,Glanza,Hatchback,2021,62908,Petrol,Manual,First Owner,Individual,Delhi,1.2,22.9,830000,447000
+CAR_1213,Maruti Suzuki,Baleno,Hatchback,2019,73105,Petrol,Manual,First Owner,Dealer,Hyderabad,1.2,21.3,820000,352000
+CAR_1214,Tata,Punch,SUV,2020,93554,Petrol,Automatic,First Owner,Dealer,Delhi,1.2,21.3,842000,368000
+CAR_1215,Kia,Seltos,SUV,2021,59978,Diesel,Automatic,Second Owner,Dealer,Pune,1.5,17.7,1814000,750000
+CAR_1216,Skoda,Slavia,Sedan,2019,89168,Petrol,Manual,Second Owner,Individual,Hyderabad,1.5,17.2,1420000,448000
+CAR_1217,Maruti Suzuki,Baleno,Hatchback,2016,54758,CNG,Manual,First Owner,Individual,Delhi,1.2,28.8,869000,247000
+CAR_1218,Volkswagen,Virtus,Sedan,2016,166027,Diesel,Manual,Second Owner,Trustmark Dealer,Mumbai,1.5,21.4,1568000,365000
+CAR_1219,Kia,Sonet,SUV,2015,109017,Petrol,Automatic,Second Owner,Trustmark Dealer,Bengaluru,1.2,19.3,1166000,225000
+CAR_1220,Hyundai,Creta,SUV,2021,50097,Petrol,Manual,First Owner,Dealer,Ahmedabad,1.5,17.5,1480000,829000
+CAR_1221,MG,Hector,SUV,2017,119674,Petrol,Automatic,Fourth & Above,Dealer,Hyderabad,1.5,14.5,1890000,362000
+CAR_1222,Kia,Sonet,SUV,2023,26844,Petrol,Manual,First Owner,Individual,Bengaluru,1.2,18.7,1080000,661000
+CAR_1223,Hyundai,Venue,SUV,2022,59946,Diesel,Automatic,First Owner,Individual,Jaipur,1.2,21.8,1270000,752000
+CAR_1224,Mahindra,XUV700,SUV,2022,53170,Diesel,Automatic,Second Owner,Dealer,Mumbai,2.0,16.0,2419000,1268000
+CAR_1225,Hyundai,i20,Hatchback,2012,116171,Petrol,Manual,Second Owner,Dealer,Bengaluru,1.2,20.0,900000,128000
+CAR_1226,Toyota,Innova Crysta,MUV,2021,68879,Diesel,Automatic,First Owner,Dealer,Delhi,2.4,15.4,2722000,1450000
+CAR_1227,MG,Hector,SUV,2022,75821,Petrol,Manual,Second Owner,Individual,Hyderabad,1.5,15.1,1750000,964000
+CAR_1228,Maruti Suzuki,Ertiga,MUV,2022,32375,Diesel,Automatic,Second Owner,Dealer,Mumbai,1.5,20.3,1306000,667000
+CAR_1229,Toyota,Innova Crysta,MUV,2025,20367,Diesel,Automatic,First Owner,Individual,Chennai,2.4,17.1,2722000,2422000
+CAR_1230,Toyota,Innova Crysta,MUV,2023,40750,Diesel,Automatic,Second Owner,Dealer,Pune,2.4,15.6,2722000,1733000
+CAR_1231,Volkswagen,Virtus,Sedan,2022,75442,Petrol,Automatic,First Owner,Dealer,Pune,1.5,17.1,1512000,857000
+CAR_1232,Maruti Suzuki,Brezza,SUV,2021,96390,CNG,Automatic,Second Owner,Dealer,Kochi,1.5,26.6,1202000,520000
+CAR_1233,MG,Hector,SUV,2015,150962,CNG,Automatic,Second Owner,Dealer,Jaipur,1.5,17.6,2003000,354000
+CAR_1234,Hyundai,Creta,SUV,2017,110576,Petrol,Manual,Third Owner,Dealer,Hyderabad,1.5,16.5,1480000,388000
+CAR_1235,Skoda,Slavia,Sedan,2018,88635,Petrol,Manual,Second Owner,Individual,Kolkata,1.5,19.8,1420000,421000
+CAR_1236,Kia,Sonet,SUV,2024,29579,Petrol,Automatic,First Owner,Dealer,Mumbai,1.2,16.9,1166000,903000
+CAR_1237,Maruti Suzuki,Swift,Hatchback,2024,9100,Petrol,Manual,First Owner,Dealer,Bengaluru,1.2,26.7,750000,597000
+CAR_1238,Toyota,Innova Crysta,MUV,2018,41714,Petrol,Automatic,First Owner,Trustmark Dealer,Mumbai,2.4,12.5,2430000,958000
+CAR_1239,Hyundai,i20,Hatchback,2023,33835,CNG,Manual,First Owner,Dealer,Bengaluru,1.2,27.3,954000,637000
+CAR_1240,Mahindra,XUV300,SUV,2016,96847,Diesel,Manual,First Owner,Dealer,Delhi,1.2,21.2,1176000,299000
+CAR_1241,Kia,Sonet,SUV,2021,47841,Petrol,Manual,Second Owner,Dealer,Bengaluru,1.2,19.2,1080000,514000
+CAR_1242,Honda,Amaze,Sedan,2024,39173,Petrol,Manual,First Owner,Dealer,Delhi,1.2,20.6,850000,613000
+CAR_1243,Mahindra,XUV700,SUV,2018,106346,Diesel,Manual,Second Owner,Individual,Kolkata,2.0,18.5,2240000,619000
+CAR_1244,Tata,Tiago,Hatchback,2015,95814,Petrol,Manual,Second Owner,Individual,Mumbai,1.2,20.8,650000,119000
+CAR_1245,BMW,3 Series,Luxury Sedan,2022,29808,Diesel,Automatic,First Owner,Dealer,Hyderabad,2.0,16.8,6290000,3334000
+CAR_1246,Tata,Nexon,SUV,2024,31119,Diesel,Manual,First Owner,Individual,Delhi,1.2,21.2,1254000,960000
+CAR_1247,Kia,Seltos,SUV,2016,134577,Petrol,Automatic,Second Owner,Dealer,Delhi,1.5,15.9,1620000,366000
+CAR_1248,Toyota,Innova Crysta,MUV,2016,157965,Petrol,Automatic,Second Owner,Individual,Hyderabad,2.4,11.1,2430000,592000
+CAR_1249,Mahindra,XUV300,SUV,2019,81421,Diesel,Manual,Second Owner,Individual,Chennai,1.2,18.3,1176000,387000
+CAR_1250,Maruti Suzuki,Wagon R,Hatchback,2023,48666,Petrol,Manual,Second Owner,Dealer,Pune,1.2,22.7,620000,387000
+CAR_1251,MG,Hector,SUV,2020,46682,Petrol,Manual,First Owner,Dealer,Kolkata,1.5,12.8,1750000,723000
+CAR_1252,Mahindra,XUV300,SUV,2021,39128,Diesel,Manual,First Owner,Individual,Kolkata,1.2,18.9,1176000,609000
+CAR_1253,Kia,Seltos,SUV,2015,62428,Petrol,Manual,First Owner,Trustmark Dealer,Mumbai,1.5,16.4,1500000,316000
+CAR_1254,Maruti Suzuki,Brezza,SUV,2016,66416,Petrol,Automatic,Second Owner,Individual,Hyderabad,1.5,19.9,1134000,342000
+CAR_1255,Mahindra,Thar,SUV,2016,85262,Diesel,Manual,Second Owner,Individual,Pune,2.0,17.6,1624000,361000
+CAR_1256,Maruti Suzuki,Grand Vitara,SUV,2017,155222,Diesel,Automatic,Third Owner,Trustmark Dealer,Mumbai,1.5,24.6,1754000,407000
+CAR_1257,Hyundai,i20,Hatchback,2021,80959,Petrol,Manual,First Owner,Trustmark Dealer,Hyderabad,1.2,21.0,900000,458000
+CAR_1258,Mahindra,XUV300,SUV,2024,25825,Diesel,Manual,First Owner,Individual,Kochi,1.2,19.0,1176000,874000
+CAR_1259,Kia,Sonet,SUV,2023,41934,Diesel,Manual,First Owner,Individual,Delhi,1.2,17.5,1210000,723000
+CAR_1260,Honda,Amaze,Sedan,2014,122964,Diesel,Automatic,First Owner,Individual,Chennai,1.2,21.0,1028000,169000
+CAR_1261,Volkswagen,Polo,Hatchback,2024,19301,Diesel,Manual,First Owner,Individual,Pune,1.0,21.3,952000,725000
+CAR_1262,Maruti Suzuki,Ertiga,MUV,2014,166261,Petrol,Manual,Third Owner,Individual,Kolkata,1.5,20.7,1080000,177000
+CAR_1263,Mahindra,XUV700,SUV,2019,85415,Petrol,Automatic,Second Owner,Dealer,Hyderabad,2.0,15.8,2160000,723000
+CAR_1264,Hyundai,Venue,SUV,2021,90852,Petrol,Manual,First Owner,Dealer,Kochi,1.2,16.5,1050000,516000
+CAR_1265,Mahindra,XUV700,SUV,2016,81492,Diesel,Manual,First Owner,Dealer,Delhi,2.0,17.7,2240000,578000
+CAR_1266,Toyota,Fortuner,SUV,2020,37888,Diesel,Manual,Second Owner,Trustmark Dealer,Bengaluru,2.8,11.4,4256000,1960000
+CAR_1267,Tata,Punch,SUV,2023,13864,Petrol,Manual,First Owner,Individual,Ahmedabad,1.2,21.4,780000,509000
+CAR_1268,Maruti Suzuki,Swift,Hatchback,2019,31678,Petrol,Manual,First Owner,Dealer,Pune,1.2,22.1,750000,347000
+CAR_1269,Mahindra,XUV700,SUV,2022,45363,Petrol,Automatic,First Owner,Dealer,Delhi,2.0,13.0,2160000,1246000
+CAR_1270,Hyundai,Grand i10 Nios,Hatchback,2017,88680,Petrol,Manual,Second Owner,Trustmark Dealer,Bengaluru,1.2,20.1,700000,199000
+CAR_1271,MG,Hector,SUV,2019,93174,Petrol,Automatic,Second Owner,Individual,Hyderabad,1.5,15.3,1890000,625000
+CAR_1272,Hyundai,Verna,Sedan,2022,51055,Petrol,Manual,Second Owner,Individual,Kolkata,1.5,18.5,1350000,741000
+CAR_1273,Maruti Suzuki,Alto K10,Hatchback,2012,130836,CNG,Manual,First Owner,Dealer,Pune,1.0,30.8,477000,88000
+CAR_1274,Maruti Suzuki,Alto K10,Hatchback,2019,78985,CNG,Manual,Second Owner,Dealer,Hyderabad,1.0,30.5,477000,208000
+CAR_1275,Hyundai,Venue,SUV,2014,174475,Petrol,Manual,Second Owner,Individual,Bengaluru,1.2,18.2,1050000,205000
+CAR_1276,Kia,Seltos,SUV,2020,43083,Petrol,Automatic,First Owner,Individual,Chennai,1.5,16.2,1620000,680000
+CAR_1277,Skoda,Slavia,Sedan,2012,267390,Petrol,Automatic,Second Owner,Dealer,Kolkata,1.5,17.7,1534000,175000
+CAR_1278,Skoda,Slavia,Sedan,2020,98834,Petrol,Manual,Second Owner,Individual,Kochi,1.5,19.3,1420000,521000
+CAR_1279,Honda,Amaze,Sedan,2021,60748,Petrol,Manual,First Owner,Individual,Bengaluru,1.2,19.2,850000,437000
+CAR_1280,Maruti Suzuki,Wagon R,Hatchback,2019,76721,Diesel,Automatic,Second Owner,Individual,Kolkata,1.2,24.4,750000,305000
+CAR_1281,Maruti Suzuki,Swift,Hatchback,2024,11667,Petrol,Automatic,First Owner,Dealer,Pune,1.2,21.1,810000,658000
+CAR_1282,Tata,Altroz,Hatchback,2023,42124,Petrol,Automatic,First Owner,Dealer,Kochi,1.2,20.2,864000,518000
+CAR_1283,Tata,Altroz,Hatchback,2020,91810,Petrol,Manual,Second Owner,Trustmark Dealer,Ahmedabad,1.2,17.8,800000,314000
+CAR_1284,Maruti Suzuki,Wagon R,Hatchback,2022,30392,CNG,Manual,Second Owner,Individual,Bengaluru,1.2,32.9,657000,365000
+CAR_1285,Volkswagen,Polo,Hatchback,2018,134567,Diesel,Manual,Second Owner,Individual,Chennai,1.0,21.4,952000,292000
+CAR_1286,Toyota,Glanza,Hatchback,2014,195389,Diesel,Automatic,Third Owner,Dealer,Bengaluru,1.2,25.9,1004000,188000
+CAR_1287,Kia,Sonet,SUV,2020,77573,Petrol,Manual,First Owner,Individual,Pune,1.2,19.7,1080000,457000
+CAR_1288,Tata,Harrier,SUV,2015,140449,CNG,Automatic,Third Owner,Dealer,Delhi,2.0,22.2,2232000,381000
+CAR_1289,Mahindra,Thar,SUV,2019,91502,Petrol,Automatic,Second Owner,Individual,Kolkata,2.0,14.8,1566000,553000
+CAR_1290,Volkswagen,Polo,Hatchback,2024,25955,Diesel,Manual,First Owner,Individual,Pune,1.0,22.1,952000,703000
+CAR_1291,Kia,Seltos,SUV,2019,81247,Petrol,Manual,Second Owner,Individual,Delhi,1.5,18.1,1500000,517000
+CAR_1292,Honda,Amaze,Sedan,2018,120932,Diesel,Manual,First Owner,Dealer,Mumbai,1.2,21.4,952000,294000
+CAR_1293,Hyundai,Creta,SUV,2023,31750,Diesel,Automatic,First Owner,Dealer,Delhi,1.5,19.1,1790000,1135000
+CAR_1294,Mahindra,Scorpio-N,SUV,2025,10114,Petrol,Automatic,First Owner,Dealer,Mumbai,2.2,14.9,1890000,1727000
+CAR_1295,Kia,Sonet,SUV,2018,101140,Diesel,Automatic,Second Owner,Individual,Kolkata,1.2,20.4,1306000,360000
+CAR_1296,Maruti Suzuki,Brezza,SUV,2020,45934,Diesel,Automatic,First Owner,Trustmark Dealer,Bengaluru,1.5,21.0,1270000,605000
+CAR_1297,BMW,3 Series,Luxury Sedan,2019,98376,Petrol,Manual,First Owner,Individual,Jaipur,2.0,15.7,5200000,1598000
+CAR_1298,Hyundai,Grand i10 Nios,Hatchback,2024,46123,Petrol,Manual,First Owner,Dealer,Kolkata,1.2,17.6,700000,550000
+CAR_1299,Tata,Punch,SUV,2018,111179,Petrol,Automatic,Second Owner,Individual,Delhi,1.2,19.5,842000,259000
+CAR_1300,Maruti Suzuki,Ertiga,MUV,2019,49072,Diesel,Automatic,First Owner,Individual,Delhi,1.5,23.3,1306000,535000
+CAR_1301,Maruti Suzuki,Ertiga,MUV,2020,84291,Petrol,Manual,Second Owner,Individual,Bengaluru,1.5,19.7,1080000,472000
+CAR_1302,Toyota,Glanza,Hatchback,2013,256007,Petrol,Manual,Second Owner,Dealer,Bengaluru,1.2,25.3,830000,141000
+CAR_1303,Tata,Nexon,SUV,2016,101157,Petrol,Manual,First Owner,Trustmark Dealer,Bengaluru,1.2,16.5,1120000,262000
+CAR_1304,Kia,Sonet,SUV,2022,44862,Petrol,Manual,First Owner,Dealer,Delhi,1.2,15.1,1080000,599000
+CAR_1305,Tata,Nexon,SUV,2020,77200,Diesel,Manual,Second Owner,Dealer,Mumbai,1.2,19.9,1254000,522000
+CAR_1306,BMW,3 Series,Luxury Sedan,2017,101847,Diesel,Manual,First Owner,Dealer,Hyderabad,2.0,17.8,5824000,1335000
+CAR_1307,Volkswagen,Virtus,Sedan,2022,68680,Petrol,Manual,First Owner,Individual,Hyderabad,1.5,18.9,1400000,769000
+CAR_1308,Mercedes-Benz,C-Class,Luxury Sedan,2019,61964,Diesel,Automatic,Second Owner,Dealer,Delhi,2.0,14.0,7016000,2111000
+CAR_1309,Maruti Suzuki,Baleno,Hatchback,2018,25067,Diesel,Manual,Second Owner,Individual,Delhi,1.2,24.1,918000,332000
+CAR_1310,Kia,Sonet,SUV,2017,68747,Petrol,Manual,First Owner,Trustmark Dealer,Bengaluru,1.2,17.8,1080000,289000
+CAR_1311,BMW,3 Series,Luxury Sedan,2016,141638,Diesel,Automatic,Third Owner,Individual,Bengaluru,2.0,14.4,6290000,885000
+CAR_1312,Toyota,Innova Crysta,MUV,2022,32958,Petrol,Automatic,First Owner,Individual,Jaipur,2.4,13.5,2430000,1461000
+CAR_1313,Mahindra,XUV700,SUV,2019,66213,Petrol,Automatic,First Owner,Individual,Bengaluru,2.0,14.9,2160000,729000
+CAR_1314,Mahindra,XUV700,SUV,2021,55423,Diesel,Automatic,First Owner,Individual,Hyderabad,2.0,16.5,2419000,1171000
+CAR_1315,Maruti Suzuki,Swift,Hatchback,2019,61924,Petrol,Automatic,First Owner,Individual,Delhi,1.2,23.5,810000,330000
+CAR_1316,Maruti Suzuki,Wagon R,Hatchback,2022,76419,Petrol,Automatic,First Owner,Trustmark Dealer,Kolkata,1.2,24.0,670000,370000
+CAR_1317,Volkswagen,Polo,Hatchback,2017,77045,CNG,Automatic,Second Owner,Dealer,Chennai,1.0,22.4,973000,246000
+CAR_1318,Maruti Suzuki,Alto K10,Hatchback,2015,144267,Petrol,Automatic,First Owner,Dealer,Hyderabad,1.0,24.7,486000,120000
+CAR_1319,Hyundai,Verna,Sedan,2014,141285,Petrol,Automatic,Third Owner,Dealer,Bengaluru,1.5,20.1,1458000,256000
+CAR_1320,Mercedes-Benz,C-Class,Luxury Sedan,2012,122937,Petrol,Automatic,First Owner,Individual,Chennai,2.0,12.8,6264000,592000
+CAR_1321,Maruti Suzuki,Baleno,Hatchback,2020,57213,Petrol,Automatic,Second Owner,Dealer,Bengaluru,1.2,22.1,886000,385000
+CAR_1322,Mercedes-Benz,C-Class,Luxury Sedan,2019,107506,Petrol,Automatic,First Owner,Dealer,Pune,2.0,13.5,6264000,1809000
+CAR_1323,Tata,Tiago,Hatchback,2017,48727,Petrol,Automatic,Second Owner,Dealer,Delhi,1.2,20.6,702000,171000
+CAR_1324,Tata,Altroz,Hatchback,2022,43543,Diesel,Manual,First Owner,Dealer,Pune,1.2,22.2,896000,524000
+CAR_1325,Tata,Harrier,SUV,2013,54500,Diesel,Manual,Second Owner,Dealer,Delhi,2.0,17.4,2184000,329000
+CAR_1326,Skoda,Slavia,Sedan,2017,98303,Diesel,Manual,Second Owner,Dealer,Delhi,1.5,20.9,1590000,418000
+CAR_1327,Mahindra,XUV300,SUV,2018,86965,Petrol,Automatic,Second Owner,Dealer,Kochi,1.2,18.6,1134000,348000
+CAR_1328,Honda,Amaze,Sedan,2014,22182,Diesel,Manual,Second Owner,Dealer,Kolkata,1.2,21.0,952000,174000
+CAR_1329,Volkswagen,Polo,Hatchback,2015,188364,Petrol,Automatic,Third Owner,Trustmark Dealer,Bengaluru,1.0,19.5,918000,143000
+CAR_1330,Hyundai,Venue,SUV,2019,93504,Petrol,Manual,First Owner,Individual,Bengaluru,1.2,19.0,1050000,452000
+CAR_1331,Maruti Suzuki,Baleno,Hatchback,2025,6717,Petrol,Manual,First Owner,Dealer,Bengaluru,1.2,23.4,820000,754000
+CAR_1332,Tata,Nexon,SUV,2017,89473,Petrol,Automatic,First Owner,Dealer,Pune,1.2,17.0,1210000,352000
+CAR_1333,Kia,Seltos,SUV,2018,98105,Petrol,Manual,First Owner,Dealer,Delhi,1.5,15.5,1500000,492000
+CAR_1334,Maruti Suzuki,Wagon R,Hatchback,2019,52856,Petrol,Automatic,Second Owner,Individual,Delhi,1.2,25.4,670000,268000
+CAR_1335,Mahindra,XUV300,SUV,2021,66052,Petrol,Manual,First Owner,Dealer,Jaipur,1.2,16.5,1050000,563000
+CAR_1336,Hyundai,Verna,Sedan,2025,13355,Petrol,Manual,First Owner,Individual,Bengaluru,1.5,19.3,1350000,1231000
+CAR_1337,Maruti Suzuki,Wagon R,Hatchback,2021,49341,Petrol,Automatic,First Owner,Dealer,Chennai,1.2,26.2,670000,350000
+CAR_1338,Hyundai,Creta,SUV,2013,121048,Diesel,Automatic,Second Owner,Individual,Chennai,1.5,20.7,1790000,331000
+CAR_1339,Maruti Suzuki,Wagon R,Hatchback,2022,51417,Petrol,Manual,First Owner,Individual,Delhi,1.2,24.3,620000,397000
+CAR_1340,Mahindra,Scorpio-N,SUV,2022,70104,Diesel,Automatic,Second Owner,Individual,Hyderabad,2.2,15.6,2117000,1050000
+CAR_1341,Maruti Suzuki,Wagon R,Hatchback,2019,60102,Petrol,Manual,First Owner,Dealer,Mumbai,1.2,22.8,620000,273000
+CAR_1342,Tata,Tiago,Hatchback,2023,42173,Petrol,Automatic,Second Owner,Individual,Delhi,1.2,20.5,702000,428000
+CAR_1343,Mahindra,Scorpio-N,SUV,2024,13845,Diesel,Automatic,First Owner,Dealer,Pune,2.2,18.3,2117000,1606000
+CAR_1344,Tata,Tiago,Hatchback,2015,5209,Petrol,Manual,First Owner,Dealer,Kochi,1.2,19.9,650000,155000
+CAR_1345,Volkswagen,Virtus,Sedan,2018,95643,Petrol,Automatic,Second Owner,Dealer,Mumbai,1.5,19.7,1512000,407000
+CAR_1346,Honda,City,Sedan,2019,70226,Petrol,Manual,Second Owner,Individual,Pune,1.5,16.0,1420000,431000
+CAR_1347,MG,Hector,SUV,2021,72460,Petrol,Manual,First Owner,Individual,Chennai,1.5,16.1,1750000,861000
+CAR_1348,Hyundai,Verna,Sedan,2021,19650,CNG,Manual,First Owner,Dealer,Delhi,1.5,25.0,1431000,758000
+CAR_1349,Honda,Amaze,Sedan,2021,44965,Petrol,Manual,Second Owner,Dealer,Hyderabad,1.2,18.8,850000,358000
+CAR_1350,Maruti Suzuki,Grand Vitara,SUV,2017,118972,Petrol,Manual,Second Owner,Individual,Bengaluru,1.5,22.1,1450000,430000
+CAR_1351,Toyota,Glanza,Hatchback,2022,45218,Diesel,Manual,Third Owner,Individual,Delhi,1.2,25.4,930000,465000
+CAR_1352,Maruti Suzuki,Baleno,Hatchback,2019,49031,CNG,Manual,First Owner,Trustmark Dealer,Bengaluru,1.2,26.1,869000,363000
+CAR_1353,Kia,Seltos,SUV,2018,54243,Petrol,Manual,Second Owner,Dealer,Kochi,1.5,17.5,1500000,433000
+CAR_1354,Honda,Amaze,Sedan,2019,72640,Diesel,Automatic,First Owner,Individual,Delhi,1.2,20.7,1028000,348000
+CAR_1355,BMW,3 Series,Luxury Sedan,2013,177022,Diesel,Automatic,First Owner,Dealer,Delhi,2.0,14.8,6290000,644000
+CAR_1356,Toyota,Fortuner,SUV,2021,62874,Diesel,Automatic,First Owner,Dealer,Hyderabad,2.8,14.3,4596000,2725000
+CAR_1357,Volkswagen,Polo,Hatchback,2014,157184,Petrol,Manual,First Owner,Individual,Jaipur,1.0,19.5,850000,149000
+CAR_1358,Maruti Suzuki,Grand Vitara,SUV,2022,11482,Petrol,Manual,First Owner,Individual,Jaipur,1.5,21.6,1450000,923000
+CAR_1359,Toyota,Fortuner,SUV,2018,115264,Petrol,Automatic,Second Owner,Individual,Kochi,2.8,8.5,4104000,1317000
+CAR_1360,Volkswagen,Virtus,Sedan,2023,52017,Diesel,Manual,First Owner,Individual,Chennai,1.5,18.5,1568000,1017000
+CAR_1361,Tata,Punch,SUV,2023,36567,Petrol,Manual,First Owner,Individual,Hyderabad,1.2,19.8,780000,522000
+CAR_1362,Tata,Altroz,Hatchback,2021,38057,Petrol,Manual,Second Owner,Trustmark Dealer,Kochi,1.2,19.8,800000,388000
+CAR_1363,Maruti Suzuki,Ertiga,MUV,2023,43077,Petrol,Automatic,First Owner,Individual,Jaipur,1.5,19.6,1166000,869000
+CAR_1364,Maruti Suzuki,Dzire,Sedan,2015,72596,Petrol,Manual,First Owner,Dealer,Mumbai,1.2,22.6,800000,218000
+CAR_1365,Toyota,Innova Crysta,MUV,2022,63754,Petrol,Automatic,First Owner,Dealer,Bengaluru,2.4,13.3,2430000,1360000
+CAR_1366,Skoda,Slavia,Sedan,2020,75033,Petrol,Manual,First Owner,Dealer,Delhi,1.5,18.1,1420000,551000
+CAR_1367,Tata,Harrier,SUV,2021,52170,Petrol,Automatic,Second Owner,Trustmark Dealer,Delhi,2.0,17.3,2106000,880000
+CAR_1368,Tata,Tiago,Hatchback,2023,19128,Petrol,Manual,First Owner,Individual,Bengaluru,1.2,18.2,650000,417000
+CAR_1369,MG,Hector,SUV,2023,27905,Diesel,Automatic,First Owner,Trustmark Dealer,Mumbai,1.5,15.5,2117000,1463000
+CAR_1370,Mercedes-Benz,C-Class,Luxury Sedan,2019,42707,Diesel,Automatic,First Owner,Individual,Delhi,2.0,17.1,7016000,2058000
+CAR_1371,Honda,Amaze,Sedan,2018,40033,Petrol,Automatic,Second Owner,Dealer,Delhi,1.2,18.4,918000,295000
+CAR_1372,Hyundai,Verna,Sedan,2019,98591,Petrol,Automatic,First Owner,Dealer,Delhi,1.5,17.5,1458000,589000
+CAR_1373,Maruti Suzuki,Wagon R,Hatchback,2024,11617,Petrol,Manual,First Owner,Individual,Delhi,1.2,22.4,620000,516000
+CAR_1374,BMW,3 Series,Luxury Sedan,2024,32905,Diesel,Automatic,First Owner,Dealer,Delhi,2.0,15.6,6290000,4608000
+CAR_1375,Tata,Harrier,SUV,2018,144513,Petrol,Automatic,First Owner,Dealer,Bengaluru,2.0,17.6,2106000,599000
+CAR_1376,Hyundai,Grand i10 Nios,Hatchback,2021,66916,Petrol,Manual,First Owner,Individual,Pune,1.2,20.2,700000,348000
+CAR_1377,Tata,Altroz,Hatchback,2021,73741,Petrol,Manual,First Owner,Dealer,Ahmedabad,1.2,18.1,800000,395000
+CAR_1378,Hyundai,Verna,Sedan,2021,64503,Petrol,Automatic,Third Owner,Individual,Kochi,1.5,19.6,1458000,620000
+CAR_1379,Tata,Tiago,Hatchback,2019,75911,CNG,Manual,First Owner,Individual,Bengaluru,1.2,26.3,689000,260000
+CAR_1380,Mercedes-Benz,C-Class,Luxury Sedan,2019,95052,Diesel,Automatic,Second Owner,Trustmark Dealer,Bengaluru,2.0,14.5,7016000,1831000
+CAR_1381,Toyota,Glanza,Hatchback,2018,65151,Diesel,Manual,Third Owner,Dealer,Chennai,1.2,25.3,930000,291000
+CAR_1382,Mahindra,XUV300,SUV,2023,39690,Diesel,Manual,First Owner,Dealer,Chennai,1.2,18.8,1176000,777000
+CAR_1383,Toyota,Innova Crysta,MUV,2017,93930,Diesel,Automatic,Third Owner,Individual,Delhi,2.4,14.5,2722000,750000
+CAR_1384,Mahindra,Thar,SUV,2023,46426,Diesel,Manual,First Owner,Dealer,Pune,2.0,18.9,1624000,1028000
+CAR_1385,Toyota,Fortuner,SUV,2017,82233,Diesel,Automatic,Second Owner,Dealer,Hyderabad,2.8,13.6,4596000,1485000
+CAR_1386,Maruti Suzuki,Brezza,SUV,2025,16088,CNG,Manual,First Owner,Dealer,Mumbai,1.5,26.1,1113000,989000
+CAR_1387,Tata,Harrier,SUV,2019,121071,Diesel,Automatic,First Owner,Dealer,Mumbai,2.0,20.1,2359000,806000
+CAR_1388,Hyundai,Verna,Sedan,2025,12176,Petrol,Manual,First Owner,Dealer,Mumbai,1.5,17.0,1350000,1180000
+CAR_1389,Maruti Suzuki,Ertiga,MUV,2019,64882,Petrol,Manual,Second Owner,Individual,Ahmedabad,1.5,21.8,1080000,394000
+CAR_1390,Tata,Nexon,SUV,2017,124868,Petrol,Manual,First Owner,Dealer,Bengaluru,1.2,17.6,1120000,296000
+CAR_1391,Hyundai,Grand i10 Nios,Hatchback,2019,98757,Petrol,Automatic,First Owner,Dealer,Hyderabad,1.2,21.3,756000,311000
+CAR_1392,Tata,Harrier,SUV,2014,174376,Diesel,Automatic,First Owner,Individual,Mumbai,2.0,17.6,2359000,392000
+CAR_1393,Hyundai,Verna,Sedan,2022,47850,Petrol,Manual,First Owner,Dealer,Kolkata,1.5,18.8,1350000,816000
+CAR_1394,Tata,Harrier,SUV,2025,2500,Diesel,Manual,First Owner,Dealer,Delhi,2.0,19.1,2184000,2031000
+CAR_1395,Maruti Suzuki,Grand Vitara,SUV,2018,71905,Diesel,Automatic,First Owner,Dealer,Bengaluru,1.5,22.7,1754000,608000
+CAR_1396,Mahindra,Thar,SUV,2025,23763,Petrol,Manual,Second Owner,Dealer,Pune,2.0,15.5,1450000,1077000
+CAR_1397,Tata,Altroz,Hatchback,2022,51380,Petrol,Automatic,First Owner,Trustmark Dealer,Delhi,1.2,18.2,864000,517000
+CAR_1398,Tata,Punch,SUV,2016,100407,Diesel,Manual,First Owner,Dealer,Bengaluru,1.2,22.6,874000,202000
+CAR_1399,Tata,Tiago,Hatchback,2019,97931,Petrol,Manual,First Owner,Individual,Mumbai,1.2,18.9,650000,247000
+CAR_1400,Maruti Suzuki,Grand Vitara,SUV,2023,30352,Petrol,Manual,First Owner,Dealer,Pune,1.5,20.3,1450000,1050000
+CAR_1401,Maruti Suzuki,Wagon R,Hatchback,2022,54540,Petrol,Manual,First Owner,Dealer,Kochi,1.2,23.4,620000,345000
+CAR_1402,Honda,Amaze,Sedan,2022,58506,Diesel,Manual,Second Owner,Individual,Ahmedabad,1.2,21.7,952000,501000
+CAR_1403,Volkswagen,Polo,Hatchback,2023,35853,Petrol,Manual,First Owner,Individual,Bengaluru,1.0,17.9,850000,515000
+CAR_1404,Toyota,Fortuner,SUV,2022,2500,Diesel,Automatic,First Owner,Dealer,Mumbai,2.8,10.4,4596000,2952000
+CAR_1405,Toyota,Innova Crysta,MUV,2018,105876,Diesel,Automatic,Third Owner,Dealer,Hyderabad,2.4,12.8,2722000,794000
+CAR_1406,Honda,City,Sedan,2018,70099,CNG,Manual,Second Owner,Dealer,Delhi,1.5,25.7,1505000,466000
+CAR_1407,Tata,Harrier,SUV,2017,104815,Diesel,Automatic,Second Owner,Dealer,Ahmedabad,2.0,22.0,2359000,581000
+CAR_1408,Toyota,Innova Crysta,MUV,2024,11307,Diesel,Automatic,Second Owner,Individual,Kolkata,2.4,14.9,2722000,1928000
+CAR_1409,Maruti Suzuki,Swift,Hatchback,2019,73862,CNG,Manual,Second Owner,Individual,Bengaluru,1.2,30.4,795000,312000
+CAR_1410,Toyota,Glanza,Hatchback,2019,66932,Diesel,Manual,Second Owner,Dealer,Delhi,1.2,26.7,930000,363000
+CAR_1411,Maruti Suzuki,Dzire,Sedan,2020,71606,Petrol,Manual,Second Owner,Dealer,Jaipur,1.2,21.4,800000,316000
+CAR_1412,MG,Hector,SUV,2022,48749,Petrol,Automatic,First Owner,Dealer,Pune,1.5,12.8,1890000,1089000
+CAR_1413,Maruti Suzuki,Swift,Hatchback,2020,92112,Petrol,Manual,First Owner,Dealer,Mumbai,1.2,22.2,750000,358000
+CAR_1414,Volkswagen,Polo,Hatchback,2018,137988,Petrol,Automatic,First Owner,Individual,Pune,1.0,20.7,918000,265000
+CAR_1415,Hyundai,Grand i10 Nios,Hatchback,2021,20999,Petrol,Manual,Third Owner,Individual,Kochi,1.2,21.5,700000,345000
+CAR_1416,BMW,3 Series,Luxury Sedan,2014,118473,Petrol,Automatic,First Owner,Dealer,Chennai,2.0,13.1,5616000,770000
+CAR_1417,Maruti Suzuki,Baleno,Hatchback,2021,45777,Petrol,Automatic,First Owner,Dealer,Bengaluru,1.2,22.7,886000,427000
+CAR_1418,Hyundai,Venue,SUV,2015,156593,Diesel,Manual,Third Owner,Individual,Kolkata,1.2,20.3,1176000,206000
+CAR_1419,Volkswagen,Polo,Hatchback,2024,23050,CNG,Manual,First Owner,Trustmark Dealer,Mumbai,1.0,22.2,901000,659000
+CAR_1420,Tata,Nexon,SUV,2021,33670,Petrol,Automatic,First Owner,Dealer,Kolkata,1.2,18.8,1210000,579000
+CAR_1421,Kia,Sonet,SUV,2015,98093,Diesel,Manual,First Owner,Dealer,Ahmedabad,1.2,20.0,1210000,259000
+CAR_1422,Kia,Seltos,SUV,2022,32274,Petrol,Manual,Second Owner,Dealer,Chennai,1.5,16.7,1500000,815000
+CAR_1423,Volkswagen,Polo,Hatchback,2018,110816,Petrol,Manual,Second Owner,Individual,Delhi,1.0,20.1,850000,268000
+CAR_1424,Maruti Suzuki,Alto K10,Hatchback,2015,127895,Petrol,Automatic,Second Owner,Dealer,Pune,1.0,22.9,486000,106000
+CAR_1425,Maruti Suzuki,Wagon R,Hatchback,2012,83290,Diesel,Automatic,Second Owner,Dealer,Chennai,1.2,27.6,750000,126000
+CAR_1426,Hyundai,Grand i10 Nios,Hatchback,2019,85361,CNG,Manual,First Owner,Trustmark Dealer,Kolkata,1.2,28.1,742000,294000
+CAR_1427,Skoda,Slavia,Sedan,2018,64445,Diesel,Automatic,Fourth & Above,Dealer,Delhi,1.5,20.0,1718000,406000
+CAR_1428,Toyota,Fortuner,SUV,2023,40602,Diesel,Manual,First Owner,Dealer,Bengaluru,2.8,12.8,4256000,2966000
+CAR_1429,MG,Hector,SUV,2014,164440,Petrol,Manual,Third Owner,Dealer,Bengaluru,1.5,13.8,1750000,269000
+CAR_1430,Maruti Suzuki,Ertiga,MUV,2024,6610,CNG,Automatic,First Owner,Individual,Chennai,1.5,26.0,1236000,891000
+CAR_1431,Tata,Harrier,SUV,2022,52669,Petrol,Automatic,First Owner,Dealer,Kochi,2.0,14.8,2106000,1181000
+CAR_1432,Maruti Suzuki,Brezza,SUV,2018,102619,Petrol,Manual,Second Owner,Dealer,Bengaluru,1.5,18.9,1050000,363000
+CAR_1433,Honda,Amaze,Sedan,2019,21645,Diesel,Automatic,First Owner,Dealer,Jaipur,1.2,21.3,1028000,422000
+CAR_1434,BMW,3 Series,Luxury Sedan,2023,15333,Diesel,Automatic,First Owner,Dealer,Pune,2.0,16.7,6290000,3798000
+CAR_1435,Mahindra,Thar,SUV,2023,35747,Petrol,Automatic,First Owner,Dealer,Mumbai,2.0,14.1,1566000,1038000
+CAR_1436,Honda,Amaze,Sedan,2025,2500,Petrol,Manual,First Owner,Dealer,Kolkata,1.2,18.3,850000,720000
+CAR_1437,Maruti Suzuki,Dzire,Sedan,2012,129433,Petrol,Automatic,First Owner,Dealer,Delhi,1.2,23.8,864000,148000
+CAR_1438,Toyota,Fortuner,SUV,2025,9228,Diesel,Automatic,First Owner,Dealer,Mumbai,2.8,13.3,4596000,3836000
+CAR_1439,MG,Hector,SUV,2015,139384,Diesel,Manual,Third Owner,Individual,Hyderabad,1.5,18.2,1960000,301000
+CAR_1440,Kia,Sonet,SUV,2024,18763,CNG,Automatic,First Owner,Dealer,Jaipur,1.2,21.3,1236000,961000
+CAR_1441,Maruti Suzuki,Swift,Hatchback,2023,39570,Petrol,Manual,First Owner,Dealer,Bengaluru,1.2,24.5,750000,506000
+CAR_1442,Hyundai,Grand i10 Nios,Hatchback,2012,171496,CNG,Manual,Second Owner,Trustmark Dealer,Delhi,1.2,26.8,742000,111000
+CAR_1443,Maruti Suzuki,Dzire,Sedan,2020,94969,Petrol,Manual,Second Owner,Dealer,Jaipur,1.2,22.6,800000,309000
+CAR_1444,Hyundai,Creta,SUV,2015,51973,Diesel,Manual,First Owner,Individual,Delhi,1.5,20.1,1658000,419000
+CAR_1445,Skoda,Slavia,Sedan,2021,61778,Petrol,Manual,First Owner,Individual,Bengaluru,1.5,18.6,1420000,699000
+CAR_1446,Tata,Harrier,SUV,2015,155512,Petrol,Automatic,Second Owner,Individual,Ahmedabad,2.0,18.3,2106000,428000
+CAR_1447,Toyota,Glanza,Hatchback,2023,24712,Petrol,Automatic,First Owner,Dealer,Pune,1.2,21.6,896000,612000
+CAR_1448,Volkswagen,Virtus,Sedan,2020,42097,Petrol,Manual,First Owner,Trustmark Dealer,Delhi,1.5,17.4,1400000,543000
+CAR_1449,Volkswagen,Virtus,Sedan,2023,42511,Petrol,Manual,First Owner,Dealer,Delhi,1.5,17.8,1400000,865000
+CAR_1450,Maruti Suzuki,Swift,Hatchback,2015,65792,Diesel,Manual,First Owner,Dealer,Bengaluru,1.2,23.5,840000,213000
+CAR_1451,Hyundai,i20,Hatchback,2012,216452,Petrol,Manual,Second Owner,Dealer,Bengaluru,1.2,20.0,900000,126000
+CAR_1452,Hyundai,Verna,Sedan,2023,24297,CNG,Automatic,First Owner,Dealer,Bengaluru,1.5,26.8,1545000,1050000
+CAR_1453,Toyota,Innova Crysta,MUV,2019,93518,Diesel,Manual,First Owner,Dealer,Bengaluru,2.4,14.8,2520000,1160000
+CAR_1454,Mercedes-Benz,C-Class,Luxury Sedan,2020,74651,Diesel,Automatic,First Owner,Dealer,Hyderabad,2.0,16.6,7016000,2771000
+CAR_1455,Maruti Suzuki,Wagon R,Hatchback,2024,15053,Petrol,Manual,First Owner,Dealer,Delhi,1.2,23.0,620000,497000
+CAR_1456,Maruti Suzuki,Grand Vitara,SUV,2018,156615,Diesel,Automatic,First Owner,Individual,Delhi,1.5,22.4,1754000,604000
+CAR_1457,Tata,Harrier,SUV,2021,49961,Petrol,Automatic,Second Owner,Dealer,Mumbai,2.0,14.2,2106000,907000
+CAR_1458,Mercedes-Benz,C-Class,Luxury Sedan,2020,82011,Diesel,Manual,Second Owner,Individual,Delhi,2.0,14.0,6496000,2064000
+CAR_1459,Toyota,Fortuner,SUV,2017,92823,Diesel,Manual,Second Owner,Trustmark Dealer,Ahmedabad,2.8,14.4,4256000,1065000
+CAR_1460,Maruti Suzuki,Baleno,Hatchback,2019,98890,CNG,Manual,First Owner,Dealer,Pune,1.2,30.8,869000,335000
+CAR_1461,Maruti Suzuki,Alto K10,Hatchback,2020,46142,Petrol,Manual,First Owner,Dealer,Chennai,1.0,25.4,450000,220000
+CAR_1462,Hyundai,i20,Hatchback,2014,136952,Petrol,Manual,First Owner,Trustmark Dealer,Bengaluru,1.2,21.2,900000,179000
+CAR_1463,Hyundai,i20,Hatchback,2021,74960,CNG,Manual,Second Owner,Dealer,Mumbai,1.2,27.8,954000,445000
+CAR_1464,Maruti Suzuki,Swift,Hatchback,2023,16058,CNG,Automatic,First Owner,Dealer,Ahmedabad,1.2,26.9,859000,613000
+CAR_1465,Hyundai,Venue,SUV,2018,125425,Petrol,Automatic,Second Owner,Dealer,Chennai,1.2,17.1,1134000,367000
+CAR_1466,Kia,Seltos,SUV,2020,97972,Petrol,Automatic,First Owner,Individual,Ahmedabad,1.5,17.6,1620000,654000
+CAR_1467,Tata,Punch,SUV,2020,75850,Petrol,Manual,First Owner,Individual,Pune,1.2,18.0,780000,337000
+CAR_1468,Kia,Seltos,SUV,2021,55748,Petrol,Automatic,Third Owner,Individual,Delhi,1.5,16.0,1620000,665000
+CAR_1469,Maruti Suzuki,Swift,Hatchback,2021,70424,Petrol,Manual,First Owner,Dealer,Bengaluru,1.2,23.8,750000,395000
+CAR_1470,Volkswagen,Polo,Hatchback,2017,124851,Diesel,Manual,First Owner,Trustmark Dealer,Jaipur,1.0,19.9,952000,249000
+CAR_1471,Tata,Punch,SUV,2017,99738,Diesel,Manual,Second Owner,Trustmark Dealer,Kochi,1.2,23.1,874000,215000
+CAR_1472,Hyundai,Verna,Sedan,2025,8337,Petrol,Manual,First Owner,Individual,Mumbai,1.5,17.4,1350000,1182000
+CAR_1473,Tata,Altroz,Hatchback,2017,56727,Petrol,Manual,Second Owner,Dealer,Kolkata,1.2,19.6,800000,195000
+CAR_1474,Toyota,Glanza,Hatchback,2020,53157,Petrol,Manual,First Owner,Dealer,Delhi,1.2,22.1,830000,405000
+CAR_1475,Tata,Harrier,SUV,2018,96685,Diesel,Automatic,First Owner,Dealer,Kochi,2.0,21.2,2359000,776000
+CAR_1476,Volkswagen,Virtus,Sedan,2016,106325,Petrol,Automatic,First Owner,Dealer,Kochi,1.5,18.15,1512000,358000
+CAR_1477,Maruti Suzuki,Wagon R,Hatchback,2015,147388,CNG,Manual,Second Owner,Individual,Kochi,1.2,29.7,657000,132000
+CAR_1478,Hyundai,i20,Hatchback,2024,11770,Diesel,Manual,First Owner,Dealer,Bengaluru,1.2,23.6,1008000,815000
+CAR_1479,Maruti Suzuki,Grand Vitara,SUV,2022,23346,Petrol,Automatic,Second Owner,Dealer,Chennai,1.5,22.8,1566000,906000
+CAR_1480,Tata,Harrier,SUV,2024,16699,Petrol,Automatic,First Owner,Individual,Jaipur,2.0,16.1,2106000,1580000
+CAR_1481,Hyundai,Grand i10 Nios,Hatchback,2014,139441,CNG,Manual,First Owner,Dealer,Bengaluru,1.2,25.4,742000,156000
+CAR_1482,Maruti Suzuki,Baleno,Hatchback,2019,77329,Petrol,Automatic,Second Owner,Dealer,Ahmedabad,1.2,21.9,886000,318000
+CAR_1483,Hyundai,i20,Hatchback,2022,29425,Petrol,Automatic,Third Owner,Dealer,Kolkata,1.2,21.9,972000,435000
+CAR_1484,Maruti Suzuki,Grand Vitara,SUV,2023,38524,Petrol,Manual,First Owner,Dealer,Mumbai,1.5,20.8,1450000,1081000
+CAR_1485,Mahindra,Thar,SUV,2017,91264,Diesel,Manual,Second Owner,Dealer,Mumbai,2.0,16.5,1624000,394000
+CAR_1486,Mahindra,XUV300,SUV,2012,272340,Diesel,Manual,Second Owner,Dealer,Pune,1.2,18.1,1176000,128000
+CAR_1487,Tata,Punch,SUV,2023,25268,Petrol,Manual,First Owner,Individual,Pune,1.2,19.3,780000,543000
+CAR_1488,Honda,Amaze,Sedan,2014,215874,Diesel,Manual,Third Owner,Trustmark Dealer,Mumbai,1.2,21.2,952000,125000
+CAR_1489,Tata,Harrier,SUV,2021,32205,Petrol,Automatic,Third Owner,Dealer,Chennai,2.0,16.1,2106000,890000
+CAR_1490,Mahindra,Thar,SUV,2024,21573,Diesel,Automatic,First Owner,Trustmark Dealer,Kochi,2.0,16.1,1754000,1277000
+CAR_1491,Mercedes-Benz,C-Class,Luxury Sedan,2020,28451,Diesel,Automatic,Second Owner,Individual,Pune,2.0,16.3,7016000,2439000
+CAR_1492,Kia,Seltos,SUV,2024,24834,Petrol,Manual,First Owner,Dealer,Delhi,1.5,17.3,1500000,1086000
+CAR_1493,Tata,Altroz,Hatchback,2019,84985,Petrol,Manual,First Owner,Individual,Chennai,1.2,19.2,800000,297000
+CAR_1494,Maruti Suzuki,Alto K10,Hatchback,2015,157993,Petrol,Automatic,First Owner,Dealer,Pune,1.0,24.7,486000,111000
+CAR_1495,Maruti Suzuki,Swift,Hatchback,2023,29077,CNG,Manual,First Owner,Dealer,Hyderabad,1.2,23.5,795000,546000
+CAR_1496,MG,Hector,SUV,2017,119089,Petrol,Manual,First Owner,Dealer,Chennai,1.5,14.0,1750000,451000
+CAR_1497,Maruti Suzuki,Brezza,SUV,2024,28717,Diesel,Manual,First Owner,Dealer,Kolkata,1.5,23.3,1176000,888000
+CAR_1498,Maruti Suzuki,Alto K10,Hatchback,2016,123565,CNG,Manual,Second Owner,Dealer,Kolkata,1.0,29.6,477000,122000
+CAR_1499,Maruti Suzuki,Swift,Hatchback,2021,53206,Diesel,Manual,Second Owner,Dealer,Delhi,1.2,25.8,840000,414000
+CAR_1500,Toyota,Glanza,Hatchback,2015,109572,Petrol,Automatic,Second Owner,Dealer,Kolkata,1.2,23.0,896000,210000
