@@ -33,7 +33,13 @@ Data-Science_workspace/
 │
 ├── Seaborn/
 │   └── Statistical data visualization
-│
+│ 
+├── Stats & Probability/
+│   └── Statistics & probability
+│ 
+├── MySQL/
+│   └── MySQL Database
+│ 
 └── README.md
 ```
 
