@@ -1,0 +1,10 @@
+select * from student_details;
+UPDATE student_details # using 'case' to update multiple rows
+SET age = CASE
+    WHEN student_id = 1 THEN 24
+    WHEN student_id = 2 THEN 26
+END
+WHERE student_id IN (1, 2);
+update student_details
+set email='anu11@gmail.com'
+where student_name='anu';
