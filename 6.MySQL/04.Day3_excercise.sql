@@ -1,7 +1,8 @@
-use mycompany;
+create database company;
+use company;
 			# Create TABLE worker
 create table worker 
-(Worker_Id  varchar(10) PRIMARY KEY,
+(Worker_Id  int PRIMARY KEY,
 FIRST_NAME varchar(50),
 LAST_NAME varchar(50),
 SALARY decimal(10,2),
@@ -10,21 +11,21 @@ DEPARTMENT varchar(30));
 
 insert into Worker (Worker_Id,FIRST_NAME,LAST_NAME,SALARY,JOINING_DATE,DEPARTMENT) 
 values 
-('001', 'Monika', 'Arora', 100000, '2014-02-20 09:00:00', 'HR'),
-('002', 'Niharika', 'Verma', 80000, '2014-06-11 09:00:00', 'Admin'),
-('003', 'Vishal', 'Singhal', 300000, '2014-02-20 09:00:00', 'HR'),
-('004', 'Amitabh', 'Singh', 500000, '2014-02-20 09:00:00', 'Admin'),
-('005', 'Vivek', 'Bhati', 500000, '2014-06-11 09:00:00', 'Admin'),
-('006', 'Vipul', 'Diwan', 200000, '2014-06-11 09:00:00', 'Account'),
-('007', 'Satish', 'Kumar', 75000, '2014-01-20 09:00:00', 'Account'),
-('008', 'Geetika', 'Chauhan', 90000, '2014-04-11 09:00:00', 'Admin');
+('1', 'Monika', 'Arora', 100000, '2014-02-20 09:00:00', 'HR'),
+('2', 'Niharika', 'Verma', 80000, '2014-06-11 09:00:00', 'Admin'),
+('3', 'Vishal', 'Singhal', 300000, '2014-02-20 09:00:00', 'HR'),
+('4', 'Amitabh', 'Singh', 500000, '2014-02-20 09:00:00', 'Admin'),
+('5', 'Vivek', 'Bhati', 500000, '2014-06-11 09:00:00', 'Admin'),
+('6', 'Vipul', 'Diwan', 200000, '2014-06-11 09:00:00', 'Account'),
+('7', 'Satish', 'Kumar', 75000, '2014-01-20 09:00:00', 'Account'),
+('8', 'Geetika', 'Chauhan', 90000, '2014-04-11 09:00:00', 'Admin');
 select * from worker;
-alter table worker add PRIMARY KEY (worker_id);
 				# Create TABLE Bonus
 create table Bonus
-(WORKER_REF_ID int,
+(WORKER_REF_ID int  ,
  BONUS_DATE datetime,
- BONUS_AMOUNT int);
+ BONUS_AMOUNT int,
+ FOREIGN KEY (Worker_Ref_id) REFERENCES worker(Worker_Id));
 insert into Bonus
 (WORKER_REF_ID, BONUS_DATE, BONUS_AMOUNT)
 values
@@ -38,7 +39,9 @@ values
 create table Title (
 WORKER_REF_ID int,
 WORKER_TITLE varchar(30),
-AFFECTED_FROM datetime);
+AFFECTED_FROM datetime,
+FOREIGN KEY (WORKER_REF_ID) REFERENCES worker(Worker_Id)
+);
 INSERT INTO Title
 (WORKER_REF_ID, WORKER_TITLE, AFFECTED_FROM)
 VALUES
@@ -106,30 +109,36 @@ select count(*) from worker as Employee_Count where department="Admin" ;
 -- Q-22. Write an SQL query to fetch worker names with salaries >= 50000 and <= 100000.
 select * from worker as Based_On_Salary where SALARY between 50000 and 100000;
 -- Q-23. Write an SQL query to fetch the no. of workers for each department in the descending order.
-
+select department, count(worker_id) as Total_Workers from worker 
+group by department order by Total_Workers desc;
 -- Q-24. Write an SQL query to print details of the Workers who are also Managers.
-
+select * from worker inner join title on worker.worker_id=title.worker_ref_id where title.worker_title="Manager";
 -- Q-25. Write an SQL query to fetch duplicate records having matching data in some fields of a table.
-
+select salary,count(*) as duplicate_count from worker group by salary having duplicate_count>1;
+#        or
+SELECT *FROM worker
+WHERE SALARY IN (
+    SELECT SALARY FROM worker GROUP BY SALARY HAVING COUNT(*) > 1);
 -- Q-26. Write an SQL query to show only odd rows from a table.
-
+select * from worker where worker_id%2=1;
 -- Q-27. Write an SQL query to show only even rows from a table.
-
+select * from worker where worker_id%2=0;
 -- Q-28. Write an SQL query to clone a new table from another table.
 create table CopyStudent like student_details;
 insert into Copystudent select * from student_details;
 select * from Copystudent;
 drop table copystudent;
 -- Q-29. Write an SQL query to fetch intersecting records of two tables.
-
+select* from worker w inner join bonus b on w.worker_id=b.worker_ref_id inner join title t on w.worker_id=t.worker_ref_id;
 -- Q-30. Write an SQL query to show records from one table that another table does not have.
-
+select * from worker w left join bonus b on w.worker_id=b.worker_ref_id where b.worker_ref_id is null;
 -- Q-31. Write an SQL query to show the current date and time.
 SELECT NOW();
 -- Q-32. Write an SQL query to show the top n (say 10) records of a table.
 select * from student_details limit  10;
 -- Q-33. Write an SQL query to determine the nth (say n=5) highest salary from a table.
-SELECT  * FROM Worker ORDER BY Salary DESC LIMIT 5
+select * from worker order by salary desc limit 5;
+
 -- Q-34. Write an SQL query to determine the 5th highest salary without using TOP or limit method.
 
 -- Q-35. Write an SQL query to fetch the list of employees with the same salary.
